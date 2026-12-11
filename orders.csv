@@ -1,0 +1,15 @@
+order_id,restaurant,city,customer,order_total,status,distance_km
+1,Spice Route,Chennai,Asha,450,delivered,3.2
+2,Spice Route,Chennai,Ravi,320,delivered,2.5
+3,Pizza Palace,Chennai,Asha,780,delivered,5.8
+4,Pizza Palace,Chennai,Meena,640,cancelled,4.1
+5,Noodle Bar,Bengaluru,Ravi,290,delivered,1.9
+6,Noodle Bar,Bengaluru,Kiran,510,delivered,2.7
+7,Biryani House,Hyderabad,Meena,920,delivered,6.3
+8,Biryani House,Hyderabad,Asha,860,delivered,5.2
+9,Spice Route,Chennai,Kiran,275,cancelled,3.6
+10,Pizza Palace,Chennai,Ravi,430,delivered,4.4
+11,Noodle Bar,Bengaluru,Meena,360,delivered,2.2
+12,Biryani House,Hyderabad,Kiran,1040,delivered,7.1
+13,Spice Route,Chennai,Meena,500,delivered,3.9
+14,Taco Town,Chennai,Sana,380,cancelled,2.8
