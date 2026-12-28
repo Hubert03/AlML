@@ -1,0 +1,4 @@
+order_id,n_items,price,freight,weight,installments,promised_days,month,weekday,distance_km,seller_orders,seller_late_rate,payment_type,customer_state,seller_state
+A1,1,120,25,1500,3,12,11,4,1800,40,0.15,credit_card,BA,SP
+A2,1,45,9,300,1,30,6,1,50,200,0.02,boleto,SP,SP
+A3,3,600,80,9000,8,10,12,5,2500,15,0.30,credit_card,CE,SP
