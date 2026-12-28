@@ -10,3 +10,4 @@ with open("visits.csv", "r", newline="") as file:
         restaurant = row["restaurant"]
         amount = int(row["amount"])
         VISITS.append((customer, restaurant, amount))
+        
