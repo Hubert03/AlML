@@ -22,11 +22,11 @@ orders["alert"] = orders.late_risk >= saved["threshold"]
 orders = orders.sort_values("late_risk", ascending=False)
 st.dataframe(orders)
 
-if not os.getenv("ANTHROPIC_API_KEY"):
-    st.info("Set ANTHROPIC_API_KEY to turn on questions.")
+if not os.getenv("OPENROUTER_API_KEY"):
+    st.info("Set OPENROUTER_API_KEY to turn on questions.")
     st.stop()
 
-from anthropic import Anthropic
+from openai import OpenAI
 
 question = st.chat_input("Ask about these orders")
 if question:
@@ -38,10 +38,12 @@ if question:
         "data. The model gives no reasons, so call any explanation a possibility.\n\n"
         + orders.head(50).to_csv(index=False))
     try:
-        reply = Anthropic().messages.create(
-            model="claude-haiku-5-5", max_tokens=1000, system=system,
-            messages=[{"role": "user", "content": question}])
-        st.chat_message("assistant").write(
-            "".join(b.text for b in reply.content if b.type == "text"))
+        client = OpenAI(base_url="https://openrouter.ai/api/v1",
+                        api_key=os.getenv("OPENROUTER_API_KEY"))
+        reply = client.chat.completions.create(
+            model="openrouter/free",
+            messages=[{"role": "system", "content": system},
+                      {"role": "user", "content": question}])
+        st.chat_message("assistant").write(reply.choices[0].message.content)
     except Exception as e:
         st.error(f"Could not get an answer: {e}")
