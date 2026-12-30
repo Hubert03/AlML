@@ -1,0 +1,51 @@
+order_id,order_date,city,item,cuisine,quantity,order_value,rating,delivery_time_min,payment_method,delivery_status
+1001,2026-12-01,Pune,Pizza,Italian,2,520,4.5,32,UPI,Delivered
+1002,2026-12-01,Mumbai,Burger,Fast Food,1,240,4.1,28,Card,Delivered
+1003,2026-12-01,Chennai,Biryani,Indian,3,690,4.8,41,Cash,Delivered
+1004,2026-12-02,Pune,Dosa,South Indian,2,310,4.6,25,UPI,Delivered
+1005,2026-12-02,Bengaluru,Pasta,Italian,1,430,3.9,46,Wallet,Late
+1006,2026-12-02,Mumbai,Thali,Indian,2,480,4.2,38,UPI,Delivered
+1007,2026-12-03,Pune,Sandwich,Fast Food,1,180,4.0,22,Cash,Delivered
+1008,2026-12-03,Hyderabad,Biryani,Indian,2,560,4.7,35,Card,Delivered
+1009,2026-12-03,Chennai,Idli,South Indian,4,220,4.3,31,UPI,Delivered
+1010,2026-12-03,Bengaluru,Pizza,Italian,2,610,4.6,52,Wallet,Late
+1011,2026-12-04,Pune,Biryani,Indian,1,290,4.9,29,UPI,Delivered
+1012,2026-12-04,Mumbai,Pav Bhaji,Indian,2,340,4.4,34,Cash,Delivered
+1013,2026-12-04,Hyderabad,Dosa,South Indian,2,260,3.8,44,Card,Late
+1014,2026-12-04,Chennai,Burger,Fast Food,3,570,4.1,39,UPI,Delivered
+1015,2026-12-05,Pune,Pasta,Italian,2,760,4.7,48,Card,Delivered
+1016,2026-12-05,Bengaluru,Dosa,South Indian,1,150,4.2,26,UPI,Delivered
+1017,2026-12-05,Mumbai,Pizza,Italian,3,890,4.8,55,Wallet,Late
+1018,2026-12-05,Hyderabad,Thali,Indian,2,450,4.5,36,Cash,Delivered
+1019,2026-12-06,Chennai,Biryani,Indian,2,510,4.6,33,UPI,Delivered
+1020,2026-12-06,Pune,Idli,South Indian,3,195,4.0,24,Cash,Delivered
+1021,2026-12-06,Bengaluru,Burger,Fast Food,2,390,3.7,49,Card,Late
+1022,2026-12-06,Mumbai,Sandwich,Fast Food,2,300,4.3,30,UPI,Delivered
+1023,2026-12-07,Hyderabad,Pizza,Italian,1,410,4.4,37,Wallet,Delivered
+1024,2026-12-07,Pune,Thali,Indian,2,500,4.8,42,UPI,Delivered
+1025,2026-12-07,Chennai,Dosa,South Indian,3,360,4.5,27,Card,Delivered
+1026,2026-12-07,Bengaluru,Pasta,Italian,2,680,4.2,58,Cash,Late
+1027,2026-12-08,Mumbai,Biryani,Indian,1,320,4.9,31,UPI,Delivered
+1028,2026-12-08,Pune,Burger,Fast Food,2,460,4.1,35,Card,Delivered
+1029,2026-12-08,Hyderabad,Idli,South Indian,2,130,3.9,23,Cash,Delivered
+1030,2026-12-08,Chennai,Pizza,Italian,2,590,4.6,47,Wallet,Delivered
+1031,2026-12-09,Bengaluru,Thali,Indian,1,260,4.0,40,UPI,Late
+1032,2026-12-09,Mumbai,Dosa,South Indian,2,240,4.4,29,Card,Delivered
+1033,2026-12-09,Pune,Pizza,Italian,1,350,4.7,33,UPI,Delivered
+1034,2026-12-09,Hyderabad,Biryani,Indian,3,780,4.8,45,Wallet,Delivered
+1035,2026-12-10,Chennai,Sandwich,Fast Food,2,280,4.2,26,Cash,Delivered
+1036,2026-12-10,Pune,Pasta,Italian,2,640,4.5,51,Card,Late
+1037,2026-12-10,Mumbai,Thali,Indian,3,720,4.6,43,UPI,Delivered
+1038,2026-12-10,Bengaluru,Idli,South Indian,2,160,3.8,21,Cash,Delivered
+1039,2026-12-11,Hyderabad,Burger,Fast Food,1,210,4.1,34,Card,Delivered
+1040,2026-12-11,Chennai,Pizza,Italian,3,840,4.9,49,UPI,Delivered
+1041,2026-12-11,Pune,Biryani,Indian,2,580,4.7,38,Wallet,Delivered
+1042,2026-12-11,Mumbai,Dosa,South Indian,1,120,4.0,25,Cash,Delivered
+1043,2026-12-12,Bengaluru,Pizza,Italian,2,620,4.5,54,Card,Late
+1044,2026-12-12,Hyderabad,Thali,Indian,2,470,4.3,37,UPI,Delivered
+1045,2026-12-12,Pune,Sandwich,Fast Food,3,420,4.4,28,Cash,Delivered
+1046,2026-12-12,Chennai,Idli,South Indian,2,140,4.2,24,UPI,Delivered
+1047,2026-12-13,Mumbai,Pasta,Italian,1,390,3.9,47,Wallet,Late
+1048,2026-12-13,Bengaluru,Biryani,Indian,2,540,4.8,36,UPI,Delivered
+1049,2026-12-13,Pune,Dosa,South Indian,2,230,4.6,27,Card,Delivered
+1050,2026-12-13,Hyderabad,Burger,Fast Food,2,380,4.0,41,Cash,Delivered
